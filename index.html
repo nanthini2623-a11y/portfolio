@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nanthini V - Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f8fafc;color:#0f172a}
+nav{display:flex;justify-content:space-between;padding:20px 8%;background:#fff;position:fixed;width:100%;top:0;box-shadow:0 2px 10px rgba(0,0,0,0.05);z-index:10}
+.logo{font-weight:700;font-size:20px}
+.btn{padding:12px 24px;border-radius:8px;border:none;cursor:pointer;font-weight:600;text-decoration:none;display:inline-block}
+.btn-dark{background:#0f172a;color:#fff}
+.hero{display:flex;align-items:center;min-height:100vh;padding:120px 8% 60px;gap:50px}
+.hero-left{flex:1}
+.badge{background:#dbeafe;color:#1e40af;padding:6px 14px;border-radius:20px;font-size:12px;display:inline-block;margin-bottom:20px}
+.hero-left h1{font-size:48px;line-height:1.1;margin-bottom:20px}
+.hero-left p{color:#64748b;margin-bottom:30px;max-width:500px}
+.hero-right{flex:1;display:flex;justify-content:center}
+.hero-right img{width:380px;height:480px;object-fit:cover;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,0.1)}
+section{padding:60px 8%}
+.card{background:#fff;padding:25px;border-radius:16px;box-shadow:0 4px 12px rgba(0,0,0,0.05);margin-bottom:20px}
+.tag{background:#f1f5f9;padding:5px 12px;border-radius:20px;font-size:12px;display:inline-block;margin:3px}
+@media(max-width:768px){.hero{flex-direction:column;text-align:center}.hero-right img{width:300px;height:380px}}
+</style>
+</head>
+<body>
+<nav><div class="logo">NANTHINI V</div><div><a href="#contact" class="btn btn-dark">Hire Me</a></div></nav>
+<div class="hero">
+<div class="hero-left">
+<div class="badge">● Available for Internship</div>
+<h1>Hi, I'm Nanthini V<br>Web Developer</h1>
+<p>Motivated B.E CSE student with hands-on experience in React.js, JavaScript, Vite, REST APIs, and Cloudinary.</p>
+<div style="display:flex;gap:15px;flex-wrap:wrap">
+<a href="#projects" class="btn btn-dark">View My Work →</a>
+<a href="resume.pdf" download class="btn" style="background:#fff;border:1px solid #ddd;color:#000">Download Resume</a>
+</div>
+</div>
+<div class="hero-right"><img src="photo.jpg" alt="Nanthini V"></div>
+</div>
+<section id="projects"><h2 style="margin-bottom:20px">Projects</h2><div class="card"><h3>☁️ Cloudinary Photo Gallery</h3><p style="color:#64748b;font-size:14px;margin:10px 0">Responsive web app for uploading images using cloud storage. Integrated Cloudinary Upload API.</p><div><span class="tag">React.js</span><span class="tag">Vite</span><span class="tag">Cloudinary API</span></div></div></section>
+<section id="contact" style="text-align:center;background:#fff"><h2>Contact Me</h2><p style="color:#64748b;margin:15px 0">nanthini2623@gmail.com | +91 86376 11923</p><a href="mailto:nanthini2623@gmail.com" class="btn btn-dark">Send Email</a></section>
+</body>
+</html>
