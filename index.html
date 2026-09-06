@@ -7,39 +7,60 @@
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
-body{background:#f8fafc;color:#0f172a}
-nav{display:flex;justify-content:space-between;padding:20px 8%;background:#fff;position:fixed;width:100%;top:0;box-shadow:0 2px 10px rgba(0,0,0,0.05);z-index:10}
-.logo{font-weight:700;font-size:20px}
-.btn{padding:12px 24px;border-radius:8px;border:none;cursor:pointer;font-weight:600;text-decoration:none;display:inline-block}
-.btn-dark{background:#0f172a;color:#fff}
-.hero{display:flex;align-items:center;min-height:100vh;padding:120px 8% 60px;gap:50px}
-.hero-left{flex:1}
-.badge{background:#dbeafe;color:#1e40af;padding:6px 14px;border-radius:20px;font-size:12px;display:inline-block;margin-bottom:20px}
-.hero-left h1{font-size:48px;line-height:1.1;margin-bottom:20px}
-.hero-left p{color:#64748b;margin-bottom:30px;max-width:500px}
-.hero-right{flex:1;display:flex;justify-content:center}
-.hero-right img{width:380px;height:480px;object-fit:cover;border-radius:20px;box-shadow:0 20px 40px rgba(0,0,0,0.1)}
-section{padding:60px 8%}
-.card{background:#fff;padding:25px;border-radius:16px;box-shadow:0 4px 12px rgba(0,0,0,0.05);margin-bottom:20px}
-.tag{background:#f1f5f9;padding:5px 12px;border-radius:20px;font-size:12px;display:inline-block;margin:3px}
-@media(max-width:768px){.hero{flex-direction:column;text-align:center}.hero-right img{width:300px;height:380px}}
+body{background:#f0f4ff;color:#333}
+.container{max-width:900px;margin:20px auto;background:#fff;border-radius:15px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,0.1)}
+.header{background:linear-gradient(135deg,#667eea,#764ba2);color:white;text-align:center;padding:40px 20px}
+.header img{width:140px;height:140px;border-radius:50%;border:5px solid white;object-fit:cover}
+.header h1{margin:15px 0 5px;font-size:32px}
+.btn{display:inline-block;padding:10px 20px;background:white;color:#667eea;text-decoration:none;border-radius:25px;margin:10px;font-weight:600}
+.section{padding:25px 30px}
+.section h2{color:#667eea;margin-bottom:15px;border-left:4px solid #667eea;padding-left:10px}
+ul{padding-left:20px;line-height:2}
+.box{background:#f8f9ff;padding:15px;border-radius:10px;margin-top:10px}
 </style>
 </head>
 <body>
-<nav><div class="logo">NANTHINI V</div><div><a href="#contact" class="btn btn-dark">Hire Me</a></div></nav>
-<div class="hero">
-<div class="hero-left">
-<div class="badge">● Available for Internship</div>
-<h1>Hi, I'm Nanthini V<br>Web Developer</h1>
-<p>Motivated B.E CSE student with hands-on experience in React.js, JavaScript, Vite, REST APIs, and Cloudinary.</p>
-<div style="display:flex;gap:15px;flex-wrap:wrap">
-<a href="#projects" class="btn btn-dark">View My Work →</a>
-<a href="resume.pdf" download class="btn" style="background:#fff;border:1px solid #ddd;color:#000">Download Resume</a>
+<div class="container">
+<div class="header">
+<img src="photo.jpg" alt="Nanthini V">
+<h1>NANTHINI V</h1>
+<p>AWS Cloud & DevOps Enthusiast | Skillathon 2.0 Project</p>
+<a href="resume.pdf" class="btn" target="_blank">View Resume</a>
+<a href="https://github.com/nanthini2623-a11y/portfolio" class="btn" target="_blank">GitHub Repo</a>
+</div>
+
+<div class="section">
+<h2>Project Information</h2>
+<div class="box">
+<p><b>Project Title:</b> CI/CD Automated Deployment of Personal Portfolio Website Using AWS S3 and CodePipeline</p>
+<p><b>Student Name:</b> Nanthini V</p>
+<p><b>Domain:</b> Cloud Computing - DevOps</p>
+<p><b>S3 Bucket:</b> nanthini-cicd-2026</p>
+<p><b>Pipeline Name:</b> nanthini-portfolio-pipeline</p>
+<p><b>Live Website:</b> http://nanthini-cicd-2026.s3-website-ap-southeast-2.amazonaws.com</p>
 </div>
 </div>
-<div class="hero-right"><img src="photo.jpg" alt="Nanthini V"></div>
+
+<div class="section">
+<h2>Technologies Used</h2>
+<ul>
+<li>AWS S3 - Static Website Hosting</li>
+<li>AWS CodePipeline - CI/CD Automation</li>
+<li>GitHub - Source Code Management</li>
+<li>HTML5, CSS3</li>
+</ul>
 </div>
-<section id="projects"><h2 style="margin-bottom:20px">Projects</h2><div class="card"><h3>☁️ Cloudinary Photo Gallery</h3><p style="color:#64748b;font-size:14px;margin:10px 0">Responsive web app for uploading images using cloud storage. Integrated Cloudinary Upload API.</p><div><span class="tag">React.js</span><span class="tag">Vite</span><span class="tag">Cloudinary API</span></div></div></section>
-<section id="contact" style="text-align:center;background:#fff"><h2>Contact Me</h2><p style="color:#64748b;margin:15px 0">nanthini2623@gmail.com | +91 86376 11923</p><a href="mailto:nanthini2623@gmail.com" class="btn btn-dark">Send Email</a></section>
+
+<div class="section">
+<h2>How CI/CD Works</h2>
+<div class="box">
+<p>1. Code pushed to GitHub (main branch) <br>
+2. CodePipeline detects change automatically <br>
+3. Pipeline fetches code from GitHub <br>
+4. Deploys to S3 bucket (nanthini-cicd-2026) <br>
+5. Website goes live instantly - No manual upload!</p>
+</div>
+</div>
+</div>
 </body>
 </html>
